@@ -1,0 +1,51 @@
+{
+ "tagline": "yanıñdaki tarihiy abideler",
+ "singular": "Abide",
+ "fields": {
+  "ref:RO:lmi": "LMI miras kodu",
+  "start_date": "Tarihı",
+  "architect": "Mimar",
+  "opening_hours": "İş saatları",
+  "website": "Sayt"
+ },
+ "reports": {
+  "ok": "✅ Yahşı körüne",
+  "damaged": "🧱 Zararlanğan",
+  "danger": "⚠️ Yıqılma havfı"
+ },
+ "landing": {
+  "headline": "Yanımda angi abide bar?",
+  "lead": "Romaniyada tarihiy abideler, OpenStreetMap'te olğanı kibi, yazılğan yerde LMI kodunen. Cedvel tolu degil.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodu",
+    "Abideni resmiy Tarihiy abideler cedvelinde tapmağa yardım ete."
+   ],
+   [
+    "🧱",
+    "Bugünki alı",
+    "Zararlanğan yaki havflı körünse, qayd et."
+   ]
+  ],
+  "faq": [
+   [
+    "Bu resmiy cedvelmi?",
+    "Yoq. Resmiy menba: Medeniyet nazirligi derc etken Tarihiy abideler cedveli."
+   ],
+   [
+    "İçine kirip olamı?",
+    "Er vaqıt degil. Bazıları hususiy yaki qapalı; olarğa umumiy yerden baq."
+   ]
+  ]
+ },
+ "notice": "Deral havf olsa: 112-ge telefon et. Zararnı Vilâyet medeniyet müdiriyetine bildir; programmadaki haberler akimiyetke barmay.",
+ "values": {
+  "yes": "ebet",
+  "no": "yoq"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI kodlu",
+  "hours": "🕒 Saatlı"
+ }
+}

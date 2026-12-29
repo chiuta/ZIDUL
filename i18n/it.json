@@ -1,0 +1,51 @@
+{
+ "tagline": "monumenti storici vicino a te",
+ "singular": "Monumento",
+ "fields": {
+  "ref:RO:lmi": "Codice LMI (beni culturali)",
+  "start_date": "Risale a",
+  "architect": "Architetto",
+  "opening_hours": "Orari",
+  "website": "Sito web"
+ },
+ "reports": {
+  "ok": "✅ In buono stato",
+  "damaged": "🧱 Danneggiato",
+  "danger": "⚠️ Rischio di crollo"
+ },
+ "landing": {
+  "headline": "Quale monumento ho vicino?",
+  "lead": "I monumenti storici della Romania come mappati in OpenStreetMap, con il codice LMI dove registrato. L’elenco è incompleto.",
+  "cards": [
+   [
+    "🏷️",
+    "Codice LMI",
+    "Aiuta a cercare il monumento nella Lista ufficiale dei monumenti storici."
+   ],
+   [
+    "🧱",
+    "Stato di oggi",
+    "Annota se sembra danneggiato o pericoloso."
+   ]
+  ],
+  "faq": [
+   [
+    "È l’elenco ufficiale?",
+    "No. La fonte ufficiale è la Lista dei monumenti storici pubblicata dal Ministero della Cultura."
+   ],
+   [
+    "Posso entrare?",
+    "Non per forza. Alcuni sono privati o chiusi; guardali dallo spazio pubblico."
+   ]
+  ]
+ },
+ "notice": "Pericolo immediato: chiama il 112. Segnala i danni alla Direzione distrettuale per la Cultura; le segnalazioni nell’app non arrivano alle autorità.",
+ "values": {
+  "yes": "sì",
+  "no": "no"
+ },
+ "filters": {
+  "lmi": "🏷️ Con codice LMI",
+  "hours": "🕒 Con orari"
+ }
+}

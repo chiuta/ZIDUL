@@ -1,0 +1,51 @@
+{
+ "tagline": "povijesni spomenici blizu tebe",
+ "singular": "Spomenik",
+ "fields": {
+  "ref:RO:lmi": "LMI šifra baštine",
+  "start_date": "Datira iz",
+  "architect": "Arhitekt",
+  "opening_hours": "Radno vrijeme",
+  "website": "Web-stranica"
+ },
+ "reports": {
+  "ok": "✅ Izgleda u redu",
+  "damaged": "🧱 Oštećen",
+  "danger": "⚠️ Opasnost od urušavanja"
+ },
+ "landing": {
+  "headline": "Koji je spomenik blizu mene?",
+  "lead": "Povijesni spomenici u Rumunjskoj kako su ucrtani u OpenStreetMap, s LMI šifrom gdje je zabilježena. Popis je nepotpun.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI šifra",
+    "Pomaže ti pronaći spomenik na službenom Popisu povijesnih spomenika."
+   ],
+   [
+    "🧱",
+    "Današnje stanje",
+    "Zabilježi ako izgleda oštećeno ili opasno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li ovo službeni popis?",
+    "Ne. Službeni je izvor Popis povijesnih spomenika koji objavljuje Ministarstvo kulture."
+   ],
+   [
+    "Mogu li ući?",
+    "Ne nužno. Neki su privatni ili zatvoreni; razgledaj ih s javne površine."
+   ]
+  ]
+ },
+ "notice": "Neposredna opasnost: nazovi 112. Oštećenja prijavi Županijskoj upravi za kulturu; prijave u aplikaciji ne stižu do nadležnih.",
+ "values": {
+  "yes": "da",
+  "no": "ne"
+ },
+ "filters": {
+  "lmi": "🏷️ S LMI šifrom",
+  "hours": "🕒 S radnim vremenom"
+ }
+}

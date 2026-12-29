@@ -1,0 +1,51 @@
+{
+ "tagline": "monumenta historica prope te",
+ "singular": "Monumentum",
+ "fields": {
+  "ref:RO:lmi": "Codex patrimonii LMI",
+  "start_date": "Aetas",
+  "architect": "Architectus",
+  "opening_hours": "Horae",
+  "website": "Situs interretialis"
+ },
+ "reports": {
+  "ok": "✅ Bene videtur",
+  "damaged": "🧱 Laesum",
+  "danger": "⚠️ Periculum ruinae"
+ },
+ "landing": {
+  "headline": "Quod monumentum prope me est?",
+  "lead": "Monumenta historica Romaniae in OpenStreetMap relata, cum codice LMI ubi notatus est. Index imperfectus est.",
+  "cards": [
+   [
+    "🏷️",
+    "Codex LMI",
+    "Adiuvat ad monumentum in publico Indice Monumentorum Historicorum quaerendum."
+   ],
+   [
+    "🧱",
+    "Status hodiernus",
+    "Nota si laesum aut periculosum videtur."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne hic index publicus?",
+    "Minime. Fons publicus est Index Monumentorum Historicorum a Ministerio Culturae editus."
+   ],
+   [
+    "Possumne intrare?",
+    "Non necessario. Quaedam privata aut clausa sunt; ex loco publico specta."
+   ]
+  ]
+ },
+ "notice": "Periculum praesens: voca 112. Damna Directioni Culturae comitatus defer; nuntii applicationis ad magistratus non perveniunt.",
+ "values": {
+  "yes": "ita",
+  "no": "non"
+ },
+ "filters": {
+  "lmi": "🏷️ Cum codice LMI",
+  "hours": "🕒 Cum horis"
+ }
+}

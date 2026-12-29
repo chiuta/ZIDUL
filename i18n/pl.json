@@ -1,0 +1,51 @@
+{
+ "tagline": "zabytki blisko ciebie",
+ "singular": "Zabytek",
+ "fields": {
+  "ref:RO:lmi": "Kod zabytku LMI",
+  "start_date": "Datowanie",
+  "architect": "Architekt",
+  "opening_hours": "Godziny",
+  "website": "Strona WWW"
+ },
+ "reports": {
+  "ok": "✅ Wygląda dobrze",
+  "damaged": "🧱 Uszkodzony",
+  "danger": "⚠️ Grozi zawaleniem"
+ },
+ "landing": {
+  "headline": "Jaki zabytek jest blisko mnie?",
+  "lead": "Zabytki w Rumunii naniesione w OpenStreetMap, z kodem LMI, jeśli go wpisano. Lista jest niekompletna.",
+  "cards": [
+   [
+    "🏷️",
+    "Kod LMI",
+    "Pomaga znaleźć zabytek w oficjalnym wykazie zabytków."
+   ],
+   [
+    "🧱",
+    "Stan na dziś",
+    "Zaznacz, jeśli wygląda na uszkodzony lub niebezpieczny."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy to oficjalna lista?",
+    "Nie. Oficjalnym źródłem jest Wykaz zabytków publikowany przez Ministerstwo Kultury."
+   ],
+   [
+    "Czy można wejść?",
+    "Niekoniecznie. Część to obiekty prywatne lub zamknięte; oglądaj je z przestrzeni publicznej."
+   ]
+  ]
+ },
+ "notice": "Bezpośrednie zagrożenie: dzwoń pod 112. Uszkodzenia zgłaszaj do okręgowej dyrekcji ds. kultury; zgłoszenia w aplikacji nie trafiają do władz.",
+ "values": {
+  "yes": "tak",
+  "no": "nie"
+ },
+ "filters": {
+  "lmi": "🏷️ Z kodem LMI",
+  "hours": "🕒 Z godzinami"
+ }
+}

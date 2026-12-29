@@ -1,0 +1,51 @@
+{
+ "tagline": "monumentos históricos perto de ti",
+ "singular": "Monumento",
+ "fields": {
+  "ref:RO:lmi": "Código de património LMI",
+  "start_date": "Data",
+  "architect": "Arquiteto",
+  "opening_hours": "Horário",
+  "website": "Site"
+ },
+ "reports": {
+  "ok": "✅ Parece bem",
+  "damaged": "🧱 Danificado",
+  "danger": "⚠️ Risco de queda"
+ },
+ "landing": {
+  "headline": "Que monumento há perto de mim?",
+  "lead": "Monumentos históricos na Roménia tal como mapeados no OpenStreetMap, com o código LMI quando registado. A lista está incompleta.",
+  "cards": [
+   [
+    "🏷️",
+    "Código LMI",
+    "Ajuda-te a procurar o monumento na Lista oficial dos Monumentos Históricos."
+   ],
+   [
+    "🧱",
+    "Estado atual",
+    "Assinala se parece danificado ou perigoso."
+   ]
+  ],
+  "faq": [
+   [
+    "Esta é a lista oficial?",
+    "Não. A fonte oficial é a Lista dos Monumentos Históricos publicada pelo Ministério da Cultura."
+   ],
+   [
+    "Posso entrar?",
+    "Não necessariamente. Alguns são privados ou estão fechados; vê-os a partir do espaço público."
+   ]
+  ]
+ },
+ "notice": "Perigo imediato: liga 112. Comunica os danos à Direção Distrital de Cultura; os reportes da aplicação não chegam às autoridades.",
+ "values": {
+  "yes": "sim",
+  "no": "não"
+ },
+ "filters": {
+  "lmi": "🏷️ Com código LMI",
+  "hours": "🕒 Com horário"
+ }
+}

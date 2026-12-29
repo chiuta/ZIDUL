@@ -1,0 +1,51 @@
+{
+ "tagline": "historikane monumentur paśal tute",
+ "singular": "Monumènto",
+ "fields": {
+  "ref:RO:lmi": "LMI patrimoniesqo kodo",
+  "start_date": "Andar",
+  "architect": "Arhitèkto",
+  "opening_hours": "Programo",
+  "website": "Web-rig"
+ },
+ "reports": {
+  "ok": "✅ Dićhol laććhe",
+  "damaged": "🧱 Phagado",
+  "danger": "⚠️ Śaj perel"
+ },
+ "landing": {
+  "headline": "Savo monumènto si paśal mande?",
+  "lead": "Historikane monumentur ande Rumùnia sar si pe OpenStreetMap, LMI kodosa kaj si ramome. I lìsta naj pherdi.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodo",
+    "Aʒutil tut te rodes o monumènto ande oficiàlno Lìsta e Historikane Monumentenqi."
+   ],
+   [
+    "🧱",
+    "Avdivesutno halo",
+    "Ramosar te dićhol phagado vaj darano."
+   ]
+  ],
+  "faq": [
+   [
+    "Kadaja si i oficiàlno lìsta?",
+    "Na. O oficiàlno źrolo si i Lìsta e Historikane Monumentenqi, inkaldi katar o Ministèri e Kulturaqo."
+   ],
+   [
+    "Śaj dav andre?",
+    "Na sagda. Varesave si private vaj phandle; dikh len andar o publikano than."
+   ]
+  ]
+ },
+ "notice": "Dar akana: akhar 112. Phen o phagipen e ʒudecosqe Direkciaqe vaś i Kultùra; e raportură andar i aplikàcia na aresen kaθe e autoritetur.",
+ "values": {
+  "yes": "va",
+  "no": "na"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI kodosa",
+  "hours": "🕒 Programoça"
+ }
+}

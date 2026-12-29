@@ -1,0 +1,51 @@
+{
+ "tagline": "monumente historike pranë teje",
+ "singular": "Monument",
+ "fields": {
+  "ref:RO:lmi": "Kodi i trashëgimisë LMI",
+  "start_date": "Datohet",
+  "architect": "Arkitekti",
+  "opening_hours": "Orari",
+  "website": "Faqja web"
+ },
+ "reports": {
+  "ok": "✅ Duket mirë",
+  "damaged": "🧱 I dëmtuar",
+  "danger": "⚠️ Rrezik rënieje"
+ },
+ "landing": {
+  "headline": "Cili monument është afër meje?",
+  "lead": "Monumente historike në Rumani siç janë hartuar në OpenStreetMap, me kodin LMI aty ku është shënuar. Lista është e paplotë.",
+  "cards": [
+   [
+    "🏷️",
+    "Kodi LMI",
+    "Të ndihmon ta kërkosh monumentin në Listën zyrtare të Monumenteve Historike."
+   ],
+   [
+    "🧱",
+    "Gjendja sot",
+    "Shëno nëse duket i dëmtuar ose i rrezikshëm."
+   ]
+  ],
+  "faq": [
+   [
+    "A është kjo lista zyrtare?",
+    "Jo. Burimi zyrtar është Lista e Monumenteve Historike e botuar nga Ministria e Kulturës."
+   ],
+   [
+    "A mund të hyj brenda?",
+    "Jo domosdoshmërisht. Disa janë private ose të mbyllura; shikoji nga hapësira publike."
+   ]
+  ]
+ },
+ "notice": "Rrezik i menjëhershëm: telefono 112. Dëmtimet raportoji te Drejtoria e Qarkut për Kulturën; raportet në aplikacion nuk u shkojnë autoriteteve.",
+ "values": {
+  "yes": "po",
+  "no": "jo"
+ },
+ "filters": {
+  "lmi": "🏷️ Me kod LMI",
+  "hours": "🕒 Me orar"
+ }
+}

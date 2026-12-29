@@ -1,0 +1,51 @@
+{
+ "tagline": "historické památky ve vašem okolí",
+ "singular": "Památka",
+ "fields": {
+  "ref:RO:lmi": "Památkový kód LMI",
+  "start_date": "Pochází z",
+  "architect": "Architekt",
+  "opening_hours": "Otevírací doba",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ Vypadá dobře",
+  "damaged": "🧱 Poškozená",
+  "danger": "⚠️ Hrozí pád částí"
+ },
+ "landing": {
+  "headline": "Jaká památka je poblíž?",
+  "lead": "Historické památky v Rumunsku podle zmapování v OpenStreetMap, s kódem LMI, pokud je zaznamenán. Seznam je neúplný.",
+  "cards": [
+   [
+    "🏷️",
+    "Kód LMI",
+    "Pomůže vám najít památku v oficiálním Seznamu historických památek."
+   ],
+   [
+    "🧱",
+    "Dnešní stav",
+    "Dejte vědět, pokud vypadá poškozeně nebo nebezpečně."
+   ]
+  ],
+  "faq": [
+   [
+    "Je to oficiální seznam?",
+    "Ne. Oficiálním zdrojem je Seznam historických památek vydávaný Ministerstvem kultury."
+   ],
+   [
+    "Můžu dovnitř?",
+    "Ne nutně. Některé jsou soukromé nebo zavřené; prohlédněte si je z veřejného prostranství."
+   ]
+  ]
+ },
+ "notice": "Bezprostřední nebezpečí: volejte 112. Poškození hlaste na Župní ředitelství pro kulturu; hlášení v aplikaci se k úřadům nedostanou.",
+ "values": {
+  "yes": "ano",
+  "no": "ne"
+ },
+ "filters": {
+  "lmi": "🏷️ S kódem LMI",
+  "hours": "🕒 S otevírací dobou"
+ }
+}

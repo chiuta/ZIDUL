@@ -1,0 +1,51 @@
+{
+ "tagline": "yakınındaki tarihî anıtlar",
+ "singular": "Anıt",
+ "fields": {
+  "ref:RO:lmi": "LMI miras kodu",
+  "start_date": "Tarihi",
+  "architect": "Mimar",
+  "opening_hours": "Saatler",
+  "website": "Web sitesi"
+ },
+ "reports": {
+  "ok": "✅ İyi görünüyor",
+  "damaged": "🧱 Hasarlı",
+  "danger": "⚠️ Düşme tehlikesi"
+ },
+ "landing": {
+  "headline": "Yakınımda hangi anıt var?",
+  "lead": "Romanya'daki tarihî anıtlar, OpenStreetMap'te işlendiği gibi; kayıtlıysa LMI koduyla. Liste eksiktir.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodu",
+    "Anıtı resmî Tarihî Anıtlar Listesi'nde aramana yardım eder."
+   ],
+   [
+    "🧱",
+    "Bugünkü durumu",
+    "Hasarlı ya da tehlikeli görünüyorsa not et."
+   ]
+  ],
+  "faq": [
+   [
+    "Bu resmî liste mi?",
+    "Hayır. Resmî kaynak, Kültür Bakanlığı'nın yayımladığı Tarihî Anıtlar Listesi'dir."
+   ],
+   [
+    "İçeri girebilir miyim?",
+    "Her zaman değil. Bazıları özel mülk ya da kapalıdır; kamuya açık alandan bak."
+   ]
+  ]
+ },
+ "notice": "Yakın tehlike: 112'yi ara. Hasarı İl Kültür Müdürlüğü'ne bildir; uygulamadaki bildirimler yetkililere ulaşmaz.",
+ "values": {
+  "yes": "evet",
+  "no": "hayır"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI kodlu",
+  "hours": "🕒 Saati belli"
+ }
+}

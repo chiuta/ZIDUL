@@ -1,0 +1,51 @@
+{
+ "tagline": "historiaj monumentoj proksime",
+ "singular": "Monumento",
+ "fields": {
+  "ref:RO:lmi": "Heredaĵa kodo LMI",
+  "start_date": "Datiĝas de",
+  "architect": "Arkitekto",
+  "opening_hours": "Horaro",
+  "website": "Retejo"
+ },
+ "reports": {
+  "ok": "✅ Aspektas bone",
+  "damaged": "🧱 Difektita",
+  "danger": "⚠️ Danĝero de falo"
+ },
+ "landing": {
+  "headline": "Kiu monumento estas proksime de mi?",
+  "lead": "Historiaj monumentoj en Rumanio, kiel mapigite en OpenStreetMap, kun la kodo LMI kie registrita. La listo estas nekompleta.",
+  "cards": [
+   [
+    "🏷️",
+    "Kodo LMI",
+    "Helpas vin trovi la monumenton en la oficiala Listo de Historiaj Monumentoj."
+   ],
+   [
+    "🧱",
+    "Hodiaŭa stato",
+    "Notu, se ĝi aspektas difektita aŭ danĝera."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ĉi tio estas la oficiala listo?",
+    "Ne. La oficiala fonto estas la Listo de Historiaj Monumentoj, publikigita de la Ministerio pri Kulturo."
+   ],
+   [
+    "Ĉu mi rajtas eniri?",
+    "Ne nepre. Iuj estas privataj aŭ fermitaj; rigardu ilin el publika spaco."
+   ]
+  ]
+ },
+ "notice": "Tuja danĝero: voku 112. Raportu difektojn al la Distrikta Direkcio pri Kulturo; raportoj en la aplikaĵo ne atingas la aŭtoritatojn.",
+ "values": {
+  "yes": "jes",
+  "no": "ne"
+ },
+ "filters": {
+  "lmi": "🏷️ Kun kodo LMI",
+  "hours": "🕒 Kun horaro"
+ }
+}
