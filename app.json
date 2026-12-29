@@ -1,0 +1,280 @@
+{
+  "id": "zidul",
+  "name": "ZIDUL",
+  "tagline": "monumentele istorice de lângă tine",
+  "singular": "Monument",
+  "icon": "🧱",
+  "color": "#8d3b1f",
+  "data": "https://chiuta.ro/vatra-date/zidul/",
+  "tag": "vatra-zidul",
+  "version": "0.6.0",
+  "notice": "Pericol imediat: 112. Degradările se sesizează la Direcția Județeană pentru Cultură; raportul din aplicație nu ajunge la autorități.",
+  "fields": {
+    "ref:RO:lmi": "Cod LMI",
+    "start_date": "Datare",
+    "architect": "Arhitect",
+    "opening_hours": "Program",
+    "website": "Site"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu"
+  },
+  "reports": {
+    "ok": "✅ Arată bine",
+    "damaged": "🧱 Degradat",
+    "danger": "⚠️ Pericol de cădere"
+  },
+  "bad": [
+    "damaged",
+    "danger"
+  ],
+  "filters": [
+    {
+      "id": "lmi",
+      "tag": "ref:RO:lmi",
+      "has": true,
+      "label": "🏷️ Cu cod LMI"
+    },
+    {
+      "id": "hours",
+      "tag": "opening_hours",
+      "has": true,
+      "label": "🕒 Cu program"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "historic monuments near you",
+      "singular": "Monument",
+      "fields": {
+        "ref:RO:lmi": "LMI heritage code",
+        "start_date": "Dates from",
+        "architect": "Architect",
+        "opening_hours": "Hours",
+        "website": "Website"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no"
+      },
+      "reports": {
+        "ok": "✅ Looks fine",
+        "damaged": "🧱 Damaged",
+        "danger": "⚠️ Falling hazard"
+      },
+      "filters": {
+        "lmi": "🏷️ With LMI code",
+        "hours": "🕒 With hours"
+      },
+      "notice": "Immediate danger: call 112. Report damage to the County Directorate for Culture; in-app reports do not reach authorities."
+    },
+    "hu": {
+      "tagline": "műemlékek a közeledben",
+      "singular": "Műemlék",
+      "fields": {
+        "ref:RO:lmi": "LMI műemlékkód",
+        "start_date": "Keletkezés",
+        "architect": "Építész",
+        "opening_hours": "Nyitvatartás",
+        "website": "Weboldal"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem"
+      },
+      "reports": {
+        "ok": "✅ Rendben van",
+        "damaged": "🧱 Rongált",
+        "danger": "⚠️ Omlásveszély"
+      },
+      "filters": {
+        "lmi": "🏷️ LMI-kóddal",
+        "hours": "🕒 Nyitvatartással"
+      },
+      "notice": "Közvetlen veszély: 112. A rongálódást a megyei kulturális igazgatóságnál jelentsd; az alkalmazás jelentése nem jut el a hatóságokhoz."
+    },
+    "de": {
+      "tagline": "Baudenkmäler in deiner Nähe",
+      "singular": "Denkmal",
+      "fields": {
+        "ref:RO:lmi": "LMI-Denkmalcode",
+        "start_date": "Entstanden",
+        "architect": "Architekt",
+        "opening_hours": "Öffnungszeiten",
+        "website": "Website"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein"
+      },
+      "reports": {
+        "ok": "✅ In gutem Zustand",
+        "damaged": "🧱 Beschädigt",
+        "danger": "⚠️ Einsturzgefahr"
+      },
+      "filters": {
+        "lmi": "🏷️ Mit LMI-Code",
+        "hours": "🕒 Mit Öffnungszeiten"
+      },
+      "notice": "Akute Gefahr: 112. Schäden bei der Kreisdirektion für Kultur melden; Meldungen in der App erreichen keine Behörde."
+    },
+    "fr": {
+      "tagline": "les monuments historiques près de vous",
+      "singular": "Monument",
+      "fields": {
+        "ref:RO:lmi": "Code LMI",
+        "start_date": "Date",
+        "architect": "Architecte",
+        "opening_hours": "Horaires",
+        "website": "Site web"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non"
+      },
+      "reports": {
+        "ok": "✅ En bon état",
+        "damaged": "🧱 Dégradé",
+        "danger": "⚠️ Risque de chute"
+      },
+      "filters": {
+        "lmi": "🏷️ Avec code LMI",
+        "hours": "🕒 Avec horaires"
+      },
+      "notice": "Danger immédiat : 112. Signalez les dégradations à la Direction départementale de la culture ; les signalements de l’application n’arrivent pas aux autorités."
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Ce monument e lângă mine?",
+      "lead": "Monumente istorice din România marcate în OpenStreetMap, cu codul LMI acolo unde a fost trecut. Lista nu este completă.",
+      "cards": [
+        [
+          "🏷️",
+          "Codul LMI",
+          "Te ajută să cauți monumentul în Lista monumentelor istorice."
+        ],
+        [
+          "🧱",
+          "Starea de azi",
+          "Notează dacă pare degradat sau periculos."
+        ]
+      ],
+      "faq": [
+        [
+          "Este lista oficială?",
+          "Nu. Sursa oficială este Lista monumentelor istorice publicată de Ministerul Culturii."
+        ],
+        [
+          "Pot intra?",
+          "Nu neapărat. Unele sunt proprietate privată sau închise; privește din spațiul public."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Which monument is near me?",
+      "lead": "Historic monuments in Romania as mapped in OpenStreetMap, with the LMI code where recorded. The list is incomplete.",
+      "cards": [
+        [
+          "🏷️",
+          "LMI code",
+          "Helps you look the monument up in the official List of Historic Monuments."
+        ],
+        [
+          "🧱",
+          "State today",
+          "Note if it looks damaged or dangerous."
+        ]
+      ],
+      "faq": [
+        [
+          "Is this the official list?",
+          "No. The official source is the List of Historic Monuments published by the Ministry of Culture."
+        ],
+        [
+          "Can I go in?",
+          "Not necessarily. Some are private or closed; view them from public space."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Melyik műemlék van a közelben?",
+      "lead": "Romániai műemlékek az OpenStreetMap alapján, ahol rögzítették, LMI-kóddal. A lista nem teljes.",
+      "cards": [
+        [
+          "🏷️",
+          "LMI-kód",
+          "Segít megkeresni a hivatalos műemlékjegyzékben."
+        ],
+        [
+          "🧱",
+          "Mai állapot",
+          "Jelezd, ha rongált vagy veszélyes."
+        ]
+      ],
+      "faq": [
+        [
+          "Ez a hivatalos jegyzék?",
+          "Nem. A hivatalos forrás a Kulturális Minisztérium által közzétett műemlékjegyzék."
+        ],
+        [
+          "Bemehetek?",
+          "Nem feltétlenül. Van, ami magántulajdon vagy zárva; nézd közterületről."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Welches Denkmal ist in der Nähe?",
+      "lead": "Baudenkmäler in Rumänien laut OpenStreetMap, mit LMI-Code, wo erfasst. Die Liste ist unvollständig.",
+      "cards": [
+        [
+          "🏷️",
+          "LMI-Code",
+          "Damit findest du das Denkmal in der offiziellen Denkmalliste."
+        ],
+        [
+          "🧱",
+          "Zustand heute",
+          "Vermerke Schäden oder Gefahren."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist das die amtliche Liste?",
+          "Nein. Amtlich ist die vom Kulturministerium veröffentlichte Denkmalliste."
+        ],
+        [
+          "Darf ich hinein?",
+          "Nicht unbedingt. Manche sind privat oder geschlossen; bitte vom öffentlichen Raum aus ansehen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Quel monument est près de moi ?",
+      "lead": "Monuments historiques de Roumanie selon OpenStreetMap, avec le code LMI quand il est saisi. La liste est incomplète.",
+      "cards": [
+        [
+          "🏷️",
+          "Code LMI",
+          "Pour retrouver le monument dans la liste officielle."
+        ],
+        [
+          "🧱",
+          "État actuel",
+          "Signalez une dégradation ou un danger."
+        ]
+      ],
+      "faq": [
+        [
+          "Est-ce la liste officielle ?",
+          "Non. La source officielle est la liste publiée par le ministère de la Culture."
+        ],
+        [
+          "Puis-je entrer ?",
+          "Pas forcément. Certains sont privés ou fermés ; regardez depuis l’espace public."
+        ]
+      ]
+    }
+  }
+}
