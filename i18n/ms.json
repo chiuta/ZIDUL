@@ -1,0 +1,51 @@
+{
+ "tagline": "monumen bersejarah berdekatan anda",
+ "singular": "Monumen",
+ "fields": {
+  "ref:RO:lmi": "Kod warisan LMI",
+  "start_date": "Tempoh",
+  "architect": "Arkitek",
+  "opening_hours": "Waktu operasi",
+  "website": "Laman web"
+ },
+ "reports": {
+  "ok": "✅ Nampak baik",
+  "damaged": "🧱 Rosak",
+  "danger": "⚠️ Risiko runtuh"
+ },
+ "landing": {
+  "headline": "Monumen mana yang dekat dengan saya?",
+  "lead": "Monumen bersejarah di Romania seperti dipetakan di OpenStreetMap, dengan kod LMI jika dicatat. Senarai tidak lengkap.",
+  "cards": [
+   [
+    "🏷️",
+    "Kod LMI",
+    "Membantu anda mencari monumen dalam Senarai Monumen Bersejarah rasmi."
+   ],
+   [
+    "🧱",
+    "Keadaannya kini",
+    "Catat jika ia kelihatan rosak atau berbahaya."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah ini senarai rasmi?",
+    "Tidak. Sumber rasmi ialah Senarai Monumen Bersejarah yang diterbitkan Kementerian Kebudayaan."
+   ],
+   [
+    "Bolehkah saya masuk?",
+    "Tidak semestinya. Sesetengahnya milik persendirian atau ditutup; lihat dari ruang awam."
+   ]
+  ]
+ },
+ "notice": "Bahaya segera: telefon 112. Laporkan kerosakan kepada jabatan kebudayaan daerah; laporan aplikasi tidak sampai kepada pihak berkuasa.",
+ "values": {
+  "yes": "ya",
+  "no": "tidak"
+ },
+ "filters": {
+  "lmi": "🏷️ Berkod LMI",
+  "hours": "🕒 Ada waktu operasi"
+ }
+}
