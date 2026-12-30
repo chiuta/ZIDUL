@@ -1,0 +1,51 @@
+{
+ "tagline": "majengo ya kihistoria karibu nawe",
+ "singular": "Jengo la kihistoria",
+ "fields": {
+  "ref:RO:lmi": "Msimbo wa urithi LMI",
+  "start_date": "Ya tangu",
+  "architect": "Msanifu",
+  "opening_hours": "Saa za kazi",
+  "website": "Tovuti"
+ },
+ "reports": {
+  "ok": "✅ Linaonekana sawa",
+  "damaged": "🧱 Limeharibika",
+  "danger": "⚠️ Hatari ya kuanguka"
+ },
+ "landing": {
+  "headline": "Ni jengo gani la kihistoria lililo karibu nami?",
+  "lead": "Majengo ya kihistoria nchini Romania kama yalivyochorwa katika OpenStreetMap, na msimbo wa LMI pale umeandikwa. Orodha si kamili.",
+  "cards": [
+   [
+    "🏷️",
+    "Msimbo wa LMI",
+    "Unakusaidia kulitafuta jengo katika Orodha rasmi ya Kumbukumbu za Kihistoria."
+   ],
+   [
+    "🧱",
+    "Hali ya leo",
+    "Andika kama linaonekana kuharibika au hatari."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, hii ndiyo orodha rasmi?",
+    "Hapana. Chanzo rasmi ni Orodha ya Kumbukumbu za Kihistoria inayochapishwa na Wizara ya Utamaduni."
+   ],
+   [
+    "Naweza kuingia?",
+    "Si lazima. Baadhi ni ya binafsi au yamefungwa; yatazame kutoka eneo la umma."
+   ]
+  ]
+ },
+ "notice": "Hatari ya papo hapo: piga 112. Ripoti uharibifu kwa Kurugenzi ya Utamaduni ya Kaunti; ripoti za programu hazifiki kwa mamlaka.",
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana"
+ },
+ "filters": {
+  "lmi": "🏷️ Yenye msimbo LMI",
+  "hours": "🕒 Zenye saa"
+ }
+}
