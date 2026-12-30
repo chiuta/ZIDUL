@@ -1,0 +1,51 @@
+{
+ "tagline": "taallooyinka taariikhiga ah ee kuu dhow",
+ "singular": "Taallo taariikhi ah",
+ "fields": {
+  "ref:RO:lmi": "Koodka dhaxalka LMI",
+  "start_date": "Waxay taariikhdeedu tahay",
+  "architect": "Naqshadeeye",
+  "opening_hours": "Saacadaha",
+  "website": "Mareeg"
+ },
+ "reports": {
+  "ok": "✅ Wuxuu u muuqdaa mid fiican",
+  "damaged": "🧱 Dhaawacan",
+  "danger": "⚠️ Khatar dumid"
+ },
+ "landing": {
+  "headline": "Taallo taariikhi ah oo kee ayaa ii dhow?",
+  "lead": "Taallooyinka taariikhiga ah ee Romania sida ku jirta OpenStreetMap, leh koodka LMI meesha lagu diiwaangeliyay. Liisku ma dhammaystirna.",
+  "cards": [
+   [
+    "🏷️",
+    "Koodka LMI",
+    "Wuxuu kaa caawinayaa inaad taallada ka raadiso Liiska rasmiga ah ee Taallooyinka Taariikhiga ah."
+   ],
+   [
+    "🧱",
+    "Xaaladda maanta",
+    "Diiwaangeli haddii ay u muuqato mid dhaawacan ama khatar ah."
+   ]
+  ],
+  "faq": [
+   [
+    "Kani ma liiska rasmiga ah baa?",
+    "Maya. Isha rasmiga ah waa Liiska Taallooyinka Taariikhiga ah ee ay daabacday Wasaaradda Dhaqanka."
+   ],
+   [
+    "Ma geli karaa?",
+    "Daruuri maaha. Qaar waa gaar loo leeyahay ama way xiran yihiin; ka eeg meel dadweyne."
+   ]
+  ]
+ },
+ "notice": "Khatar degdeg ah: wac 112. Dhaawaca u soo sheeg Agaasinka Dhaqanka ee Gobolka; warbixinnada app-ka ma gaaraan maamulka.",
+ "values": {
+  "yes": "haa",
+  "no": "maya"
+ },
+ "filters": {
+  "lmi": "🏷️ Leh koodka LMI",
+  "hours": "🕒 Leh saacado"
+ }
+}

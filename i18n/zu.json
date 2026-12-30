@@ -1,0 +1,51 @@
+{
+ "tagline": "izikhumbuzo zomlando eduze nawe",
+ "singular": "Isikhumbuzo",
+ "fields": {
+  "ref:RO:lmi": "Ikhodi yamagugu ye-LMI",
+  "start_date": "Kusukela ngonyaka",
+  "architect": "Umakhi-bhilidi (architect)",
+  "opening_hours": "Amahora",
+  "website": "Iwebhusayithi"
+ },
+ "reports": {
+  "ok": "✅ Kubukeka kulungile",
+  "damaged": "🧱 Kulimele",
+  "danger": "⚠️ Ingozi yokuwa"
+ },
+ "landing": {
+  "headline": "Yisiphi isikhumbuzo esiseduze nami?",
+  "lead": "Izikhumbuzo zomlando eRomania njengoba zifakwe emephini ku-OpenStreetMap, nekhodi ye-LMI lapho ibhaliwe. Uhlu aluphelele.",
+  "cards": [
+   [
+    "🏷️",
+    "Ikhodi ye-LMI",
+    "Ikusiza ukuthi ufune isikhumbuzo oHlwini Lwezikhumbuzo Zomlando olusemthethweni."
+   ],
+   [
+    "🧱",
+    "Isimo namuhla",
+    "Bika uma sibukeka silimele noma siyingozi."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe lolu uhlu olusemthethweni?",
+    "Cha. Umthombo osemthethweni uHlu Lwezikhumbuzo Zomlando olushicilelwe uMnyango Wezamasiko."
+   ],
+   [
+    "Ingabe ngingangena?",
+    "Akunjalo ngempela. Ezinye zingezabantu ngasese noma zivaliwe; zibuke usendaweni yomphakathi."
+   ]
+  ]
+ },
+ "notice": "Ingozi esondele: shayela u-112. Bika umonakalo eMqondisweni Wesifunda Wezamasiko; imibiko ye-app ayifiki eziphathimandleni.",
+ "values": {
+  "yes": "yebo",
+  "no": "cha"
+ },
+ "filters": {
+  "lmi": "🏷️ Ezinekhodi ye-LMI",
+  "hours": "🕒 Ezinamahora"
+ }
+}

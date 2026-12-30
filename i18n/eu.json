@@ -1,0 +1,51 @@
+{
+ "tagline": "inguruko monumentu historikoak",
+ "singular": "Monumentua",
+ "fields": {
+  "ref:RO:lmi": "LMI ondare-kodea",
+  "start_date": "Data",
+  "architect": "Arkitektoa",
+  "opening_hours": "Ordutegia",
+  "website": "Webgunea"
+ },
+ "reports": {
+  "ok": "✅ Itxura ona",
+  "damaged": "🧱 Hondatuta",
+  "danger": "⚠️ Erortzeko arriskua"
+ },
+ "landing": {
+  "headline": "Zein monumentu dago nire inguruan?",
+  "lead": "Errumaniako monumentu historikoak, OpenStreetMap-en mapatutakoak, LMI kodearekin jasota dagoenean. Zerrenda osatu gabe dago.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodea",
+    "Monumentua Monumentu Historikoen Zerrenda ofizialean bilatzen laguntzen du."
+   ],
+   [
+    "🧱",
+    "Gaurko egoera",
+    "Jakinarazi hondatuta edo arriskutsu badirudi."
+   ]
+  ],
+  "faq": [
+   [
+    "Hau zerrenda ofiziala da?",
+    "Ez. Iturri ofiziala Kultura Ministerioak argitaratutako Monumentu Historikoen Zerrenda da."
+   ],
+   [
+    "Sar naiteke?",
+    "Ez nahitaez. Batzuk pribatuak dira edo itxita daude; begiratu espazio publikotik."
+   ]
+  ]
+ },
+ "notice": "Berehalako arriskua: deitu 112ra. Jakinarazi kalteak Kulturako Konderri Zuzendaritzari; aplikazioko jakinarazpenak ez dira agintariengana iristen.",
+ "values": {
+  "yes": "bai",
+  "no": "ez"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI kodearekin",
+  "hours": "🕒 Ordutegiarekin"
+ }
+}

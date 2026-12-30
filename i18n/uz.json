@@ -1,0 +1,51 @@
+{
+ "tagline": "yaqiningizdagi tarixiy yodgorliklar",
+ "singular": "Yodgorlik",
+ "fields": {
+  "ref:RO:lmi": "LMI meros kodi",
+  "start_date": "Yaratilgan sanasi",
+  "architect": "Meʼmor",
+  "opening_hours": "Ish vaqti",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Yaxshi koʻrinadi",
+  "damaged": "🧱 Shikastlangan",
+  "danger": "⚠️ Qulab tushish xavfi"
+ },
+ "landing": {
+  "headline": "Qaysi yodgorlik menga yaqin?",
+  "lead": "Ruminiyadagi tarixiy yodgorliklar, OpenStreetMapʼda belgilangani boʻyicha, qayd etilgan boʻlsa LMI kodi bilan. Roʻyxat toʻliq emas.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodi",
+    "Yodgorlikni rasmiy Tarixiy yodgorliklar roʻyxatidan topishga yordam beradi."
+   ],
+   [
+    "🧱",
+    "Bugungi holati",
+    "Shikastlangan yoki xavfli koʻrinsa, qayd eting."
+   ]
+  ],
+  "faq": [
+   [
+    "Bu rasmiy roʻyxatmi?",
+    "Yoʻq. Rasmiy manba — Madaniyat vazirligi eʼlon qilgan Tarixiy yodgorliklar roʻyxati."
+   ],
+   [
+    "Ichkariga kirsam boʻladimi?",
+    "Shart emas. Baʼzilari xususiy yoki yopiq; ularni jamoat joyidan tomosha qiling."
+   ]
+  ]
+ },
+ "notice": "Bevosita xavf: 112 ga qoʻngʻiroq qiling. Shikastlanish haqida okrug Madaniyat boshqarmasiga xabar bering; ilovadagi xabarlar rasmiylarga yetib bormaydi.",
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI kodli",
+  "hours": "🕒 Ish vaqti koʻrsatilgan"
+ }
+}

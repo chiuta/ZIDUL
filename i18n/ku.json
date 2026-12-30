@@ -1,0 +1,51 @@
+{
+ "tagline": "abîdeyên dîrokî yên nêzîkî te",
+ "singular": "Abîde",
+ "fields": {
+  "ref:RO:lmi": "Koda mîrateyê LMI",
+  "start_date": "Ji dîroka",
+  "architect": "Mîmar",
+  "opening_hours": "Demjimêr",
+  "website": "Malper"
+ },
+ "reports": {
+  "ok": "✅ Baş xuya dike",
+  "damaged": "🧱 Xerabûyî",
+  "danger": "⚠️ Xetera ketina perçeyan"
+ },
+ "landing": {
+  "headline": "Kîjan abîde nêzîkî min e?",
+  "lead": "Abîdeyên dîrokî yên li Romanyayê wek ku di OpenStreetMap de hatine nexşekirin, bi koda LMI li cihên tomarkirî. Lîste ne temam e.",
+  "cards": [
+   [
+    "🏷️",
+    "Koda LMI",
+    "Alîkariya te dike ku abîdeyê di Lîsteya fermî ya Abîdeyên Dîrokî de bibînî."
+   ],
+   [
+    "🧱",
+    "Rewşa îro",
+    "Ragihîne heke xerabûyî an xeternak xuya bike."
+   ]
+  ],
+  "faq": [
+   [
+    "Ev lîsteya fermî ye?",
+    "Na. Çavkaniya fermî Lîsteya Abîdeyên Dîrokî ye ku Wezareta Çandê diweşîne."
+   ],
+   [
+    "Ez dikarim têkevim hundir?",
+    "Ne bi mecbûrî. Hin ji wan taybet an girtî ne; ji qada giştî li wan binêre."
+   ]
+  ]
+ },
+ "notice": "Xetereya lezgîn: telefonî 112 bike. Zirarê ji Midûriya Çandê ya Parêzgehê re ragihîne; ragihandinên di sepanê de nagihîjin rayedaran.",
+ "values": {
+  "yes": "erê",
+  "no": "na"
+ },
+ "filters": {
+  "lmi": "🏷️ Bi koda LMI",
+  "hours": "🕒 Bi demjimêran"
+ }
+}

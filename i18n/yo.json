@@ -1,0 +1,51 @@
+{
+ "tagline": "àwọn ohun ìrántí ìtàn nítòsí rẹ",
+ "singular": "Ohun ìrántí",
+ "fields": {
+  "ref:RO:lmi": "Kóòdù ohun àjogúnbá LMI",
+  "start_date": "Ó wà láti",
+  "architect": "Ayàwòrán ilé",
+  "opening_hours": "Àwọn wákàtí",
+  "website": "Ojúlé wẹ́ẹ̀bù"
+ },
+ "reports": {
+  "ok": "✅ Ó dára lójú",
+  "damaged": "🧱 Ó bàjẹ́",
+  "danger": "⚠️ Ewu kí nǹkan já bọ́"
+ },
+ "landing": {
+  "headline": "Ohun ìrántí wo ló wà nítòsí mi?",
+  "lead": "Àwọn ohun ìrántí ìtàn ní Romania gẹ́gẹ́ bí a ṣe fi wọ́n sórí máàpù nínú OpenStreetMap, pẹ̀lú kóòdù LMI níbi tí a kọ ọ́. Àkójọ náà kò pé.",
+  "cards": [
+   [
+    "🏷️",
+    "Kóòdù LMI",
+    "Ó ń ràn ọ́ lọ́wọ́ láti wá ohun ìrántí náà nínú Àkójọ Ìjọba ti Àwọn Ohun Ìrántí Ìtàn."
+   ],
+   [
+    "🧱",
+    "Ipò rẹ̀ lónìí",
+    "Ṣàkíyèsí bí ó bá dà bíi pé ó bàjẹ́ tàbí ó léwu."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé èyí ni àkójọ ti ìjọba?",
+    "Rárá. Orísun ti ìjọba ni Àkójọ Àwọn Ohun Ìrántí Ìtàn tí Ilé-iṣẹ́ Ìjọba fún Àṣà tẹ̀ jáde."
+   ],
+   [
+    "Ṣé mo lè wọ inú rẹ̀?",
+    "Kì í ṣe dandan. Àwọn kan jẹ́ ti aládàáni tàbí wọ́n ti pa; wò wọ́n láti ibi gbangba."
+   ]
+  ]
+ },
+ "notice": "Ewu ojú-ẹsẹ̀: pe 112. Jábọ̀ ìbàjẹ́ fún Ọ́fíìsì Àṣà ti County; ìjábọ̀ inú áàpù kì í dé ọ̀dọ̀ àwọn aláṣẹ.",
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá"
+ },
+ "filters": {
+  "lmi": "🏷️ Pẹ̀lú kóòdù LMI",
+  "hours": "🕒 Pẹ̀lú wákàtí"
+ }
+}

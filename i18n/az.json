@@ -1,0 +1,51 @@
+{
+ "tagline": "yaxınlığınızdakı tarixi abidələr",
+ "singular": "Abidə",
+ "fields": {
+  "ref:RO:lmi": "LMI irs kodu",
+  "start_date": "Yaranma tarixi",
+  "architect": "Memar",
+  "opening_hours": "İş saatları",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Yaxşı görünür",
+  "damaged": "🧱 Zədələnib",
+  "danger": "⚠️ Uçma təhlükəsi"
+ },
+ "landing": {
+  "headline": "Yaxınlığımda hansı abidə var?",
+  "lead": "Rumıniyada OpenStreetMap-də xəritəyə salınmış tarixi abidələr, qeyd edildiyi yerlərdə LMI kodu ilə. Siyahı natamamdır.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodu",
+    "Abidəni rəsmi Tarixi Abidələr Siyahısında axtarmağa kömək edir."
+   ],
+   [
+    "🧱",
+    "Bugünkü vəziyyəti",
+    "Zədəli və ya təhlükəli görünürsə, qeyd edin."
+   ]
+  ],
+  "faq": [
+   [
+    "Bu rəsmi siyahıdırmı?",
+    "Xeyr. Rəsmi mənbə Mədəniyyət Nazirliyinin dərc etdiyi Tarixi Abidələr Siyahısıdır."
+   ],
+   [
+    "İçəri girə bilərəmmi?",
+    "Mütləq deyil. Bəziləri şəxsidir və ya bağlıdır; onlara ictimai yerdən baxın."
+   ]
+  ]
+ },
+ "notice": "Ani təhlükə: 112-yə zəng edin. Zədələri Qəza Mədəniyyət İdarəsinə bildirin; tətbiqdəki bildirişlər səlahiyyətli orqanlara çatmır.",
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI kodu olanlar",
+  "hours": "🕒 İş saatları olanlar"
+ }
+}

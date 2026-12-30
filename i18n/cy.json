@@ -1,0 +1,51 @@
+{
+ "tagline": "henebion hanesyddol yn eich ymyl",
+ "singular": "Heneb",
+ "fields": {
+  "ref:RO:lmi": "Cod treftadaeth LMI",
+  "start_date": "Yn dyddio o",
+  "architect": "Pensaer",
+  "opening_hours": "Oriau",
+  "website": "Gwefan"
+ },
+ "reports": {
+  "ok": "✅ Golwg iawn",
+  "damaged": "🧱 Wedi'i difrodi",
+  "danger": "⚠️ Perygl pethau'n cwympo"
+ },
+ "landing": {
+  "headline": "Pa heneb sydd yn fy ymyl?",
+  "lead": "Henebion hanesyddol yn Rwmania fel y'u mapiwyd yn OpenStreetMap, gyda'r cod LMI lle mae wedi'i gofnodi. Mae'r rhestr yn anghyflawn.",
+  "cards": [
+   [
+    "🏷️",
+    "Cod LMI",
+    "Yn eich helpu i chwilio am yr heneb yn y Rhestr swyddogol o Henebion Hanesyddol."
+   ],
+   [
+    "🧱",
+    "Cyflwr heddiw",
+    "Nodwch os yw'n edrych wedi'i difrodi neu'n beryglus."
+   ]
+  ],
+  "faq": [
+   [
+    "Ai hon yw'r rhestr swyddogol?",
+    "Nage. Y ffynhonnell swyddogol yw'r Rhestr o Henebion Hanesyddol a gyhoeddir gan y Weinyddiaeth Ddiwylliant."
+   ],
+   [
+    "Alla i fynd i mewn?",
+    "Ddim o reidrwydd. Mae rhai'n breifat neu ar gau; edrychwch arnynt o fan cyhoeddus."
+   ]
+  ]
+ },
+ "notice": "Perygl uniongyrchol: ffoniwch 112. Rhowch wybod am ddifrod i Gyfarwyddiaeth Ddiwylliant y Sir; nid yw adroddiadau yn yr ap yn cyrraedd yr awdurdodau.",
+ "values": {
+  "yes": "ie",
+  "no": "na"
+ },
+ "filters": {
+  "lmi": "🏷️ Â chod LMI",
+  "hours": "🕒 Ag oriau"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "tagline": "sögulegar minjar nálægt þér",
+ "singular": "Minjar",
+ "fields": {
+  "ref:RO:lmi": "LMI-minjanúmer",
+  "start_date": "Frá árinu",
+  "architect": "Arkitekt",
+  "opening_hours": "Opnunartími",
+  "website": "Vefsíða"
+ },
+ "reports": {
+  "ok": "✅ Lítur vel út",
+  "damaged": "🧱 Skemmt",
+  "danger": "⚠️ Hrunhætta"
+ },
+ "landing": {
+  "headline": "Hvaða minjar eru nálægt mér?",
+  "lead": "Sögulegar minjar í Rúmeníu eins og þær eru kortlagðar í OpenStreetMap, með LMI-númeri þar sem það er skráð. Listinn er ekki tæmandi.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI-númer",
+    "Hjálpar þér að fletta minjunum upp í opinberu skránni yfir sögulegar minjar."
+   ],
+   [
+    "🧱",
+    "Ástand í dag",
+    "Láttu vita ef þær virðast skemmdar eða hættulegar."
+   ]
+  ],
+  "faq": [
+   [
+    "Er þetta opinberi listinn?",
+    "Nei. Opinbera heimildin er skráin yfir sögulegar minjar sem menningarmálaráðuneytið gefur út."
+   ],
+   [
+    "Má fara inn?",
+    "Ekki endilega. Sumar eru í einkaeigu eða lokaðar; skoðaðu þær frá almannarými."
+   ]
+  ]
+ },
+ "notice": "Yfirvofandi hætta: hringdu í 112. Tilkynntu skemmdir til menningarmálaskrifstofu sýslunnar; tilkynningar í appinu berast ekki til yfirvalda.",
+ "values": {
+  "yes": "já",
+  "no": "nei"
+ },
+ "filters": {
+  "lmi": "🏷️ Með LMI-númeri",
+  "hours": "🕒 Með opnunartíma"
+ }
+}

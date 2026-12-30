@@ -1,0 +1,51 @@
+{
+ "tagline": "historesch Monumenter an Ärer Géigend",
+ "singular": "Monument",
+ "fields": {
+  "ref:RO:lmi": "LMI-Patrimoinescode",
+  "start_date": "Datéiert vu",
+  "architect": "Architekt",
+  "opening_hours": "Ëffnungszäiten",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Gesäit gutt aus",
+  "damaged": "🧱 Beschiedegt",
+  "danger": "⚠️ Gefor, datt eppes erofbrécht"
+ },
+ "landing": {
+  "headline": "Wéi ee Monument ass a menger Géigend?",
+  "lead": "Historesch Monumenter a Rumänien, wéi an OpenStreetMap kartéiert, mat dem LMI-Code, wou agedroen. D'Lëscht ass onvollstänneg.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI-Code",
+    "Hëlleft Iech, d'Monument an der offizieller Lëscht vun den historesche Monumenter nozekucken."
+   ],
+   [
+    "🧱",
+    "Zoustand haut",
+    "Mellt, wann et beschiedegt oder geféierlech ausgesäit."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass dat déi offiziell Lëscht?",
+    "Nee. Déi offiziell Quell ass d'Lëscht vun den historesche Monumenter, déi vum Kulturministère publizéiert gëtt."
+   ],
+   [
+    "Kann ech eragoen?",
+    "Net onbedéngt. Verschiddener si privat oder zou; kuckt se vum ëffentleche Raum aus."
+   ]
+  ]
+ },
+ "notice": "Direkt Gefor: rufft den 112 un. Mellt Schied der Kulturdirektioun vum Kreis; Meldungen an der App kommen net bei den Autoritéiten un.",
+ "values": {
+  "yes": "jo",
+  "no": "nee"
+ },
+ "filters": {
+  "lmi": "🏷️ Mat LMI-Code",
+  "hours": "🕒 Mat Ëffnungszäiten"
+ }
+}

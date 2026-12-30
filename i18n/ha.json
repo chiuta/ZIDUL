@@ -1,0 +1,51 @@
+{
+ "tagline": "abubuwan tarihi kusa da kai",
+ "singular": "Abin tarihi",
+ "fields": {
+  "ref:RO:lmi": "Lambar gadon tarihi ta LMI",
+  "start_date": "Ya samo asali daga",
+  "architect": "Mai zanen gini",
+  "opening_hours": "Lokutan aiki",
+  "website": "Shafin yanar gizo"
+ },
+ "reports": {
+  "ok": "✅ Da alama lafiya",
+  "damaged": "🧱 Ya lalace",
+  "danger": "⚠️ Haɗarin faɗuwa"
+ },
+ "landing": {
+  "headline": "Wane abin tarihi ne kusa da ni?",
+  "lead": "Abubuwan tarihi a Romania kamar yadda aka sa su a taswirar OpenStreetMap, tare da lambar LMI inda aka rubuta. Jerin bai cika ba.",
+  "cards": [
+   [
+    "🏷️",
+    "Lambar LMI",
+    "Yana taimaka maka nemo abin tarihin a Jerin Abubuwan Tarihi na hukuma."
+   ],
+   [
+    "🧱",
+    "Yanayinsa a yau",
+    "Nuna idan yana da alamar lalacewa ko haɗari."
+   ]
+  ],
+  "faq": [
+   [
+    "Wannan jerin na hukuma ne?",
+    "A'a. Majiyar hukuma ita ce Jerin Abubuwan Tarihi da Ma'aikatar Al'adu ta wallafa."
+   ],
+   [
+    "Zan iya shiga?",
+    "Ba lallai ba. Wasu na masu zaman kansu ne ko a rufe suke; kalle su daga wurin jama'a."
+   ]
+  ]
+ },
+ "notice": "Haɗari na nan take: kira 112. Kai rahoton lalacewa ga Hukumar Al'adu ta Gunduma; rahotannin cikin manhaja ba sa kaiwa hukuma.",
+ "values": {
+  "yes": "eh",
+  "no": "a'a"
+ },
+ "filters": {
+  "lmi": "🏷️ Mai lambar LMI",
+  "hours": "🕒 Mai lokutan aiki"
+ }
+}
