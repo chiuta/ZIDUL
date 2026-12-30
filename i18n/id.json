@@ -1,0 +1,51 @@
+{
+ "tagline": "monumen bersejarah di dekat Anda",
+ "singular": "Monumen",
+ "fields": {
+  "ref:RO:lmi": "Kode warisan LMI",
+  "start_date": "Bertanggal",
+  "architect": "Arsitek",
+  "opening_hours": "Jam buka",
+  "website": "Situs web"
+ },
+ "reports": {
+  "ok": "✅ Tampak baik",
+  "damaged": "🧱 Rusak",
+  "danger": "⚠️ Bahaya runtuh"
+ },
+ "landing": {
+  "headline": "Monumen mana yang dekat saya?",
+  "lead": "Monumen bersejarah di Rumania sebagaimana dipetakan di OpenStreetMap, dengan kode LMI bila tercatat. Daftarnya tidak lengkap.",
+  "cards": [
+   [
+    "🏷️",
+    "Kode LMI",
+    "Membantu mencari monumen dalam Daftar Monumen Bersejarah resmi."
+   ],
+   [
+    "🧱",
+    "Kondisi saat ini",
+    "Catat jika tampak rusak atau berbahaya."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah ini daftar resmi?",
+    "Tidak. Sumber resminya adalah Daftar Monumen Bersejarah terbitan Kementerian Kebudayaan."
+   ],
+   [
+    "Bisakah saya masuk?",
+    "Belum tentu. Sebagian milik pribadi atau tutup; lihatlah dari ruang publik."
+   ]
+  ]
+ },
+ "notice": "Bahaya langsung: telepon 112. Laporkan kerusakan ke Direktorat Kebudayaan Kabupaten; laporan di aplikasi tidak sampai ke pihak berwenang.",
+ "values": {
+  "yes": "ya",
+  "no": "tidak"
+ },
+ "filters": {
+  "lmi": "🏷️ Berkode LMI",
+  "hours": "🕒 Ada jam buka"
+ }
+}
