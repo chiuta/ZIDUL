@@ -1,0 +1,51 @@
+{
+ "tagline": "mga makasaysayang monumentong malapit sa iyo",
+ "singular": "Monumento",
+ "fields": {
+  "ref:RO:lmi": "Kodigo ng pamanang LMI",
+  "start_date": "Mula pa noong",
+  "architect": "Arkitekto",
+  "opening_hours": "Oras",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Mukhang maayos",
+  "damaged": "🧱 Nasira",
+  "danger": "⚠️ Panganib na may mahulog"
+ },
+ "landing": {
+  "headline": "Anong monumento ang malapit sa akin?",
+  "lead": "Mga makasaysayang monumento sa Romania na nai-mapa sa OpenStreetMap, may kodigong LMI kung nakatala. Hindi kumpleto ang listahan.",
+  "cards": [
+   [
+    "🏷️",
+    "Kodigong LMI",
+    "Tumutulong para mahanap ang monumento sa opisyal na Listahan ng mga Makasaysayang Monumento."
+   ],
+   [
+    "🧱",
+    "Kalagayan ngayon",
+    "Itala kung mukhang nasira o delikado ito."
+   ]
+  ],
+  "faq": [
+   [
+    "Ito ba ang opisyal na listahan?",
+    "Hindi. Ang opisyal na pinagmulan ay ang Listahan ng mga Makasaysayang Monumento na inilathala ng Ministry of Culture."
+   ],
+   [
+    "Puwede ba akong pumasok?",
+    "Hindi naman tiyak. Ang ilan ay pribado o sarado; tingnan ang mga ito mula sa pampublikong lugar."
+   ]
+  ]
+ },
+ "notice": "Agarang panganib: tumawag sa 112. Iulat ang pinsala sa County Directorate for Culture; hindi umaabot sa mga awtoridad ang mga ulat sa app.",
+ "values": {
+  "yes": "oo",
+  "no": "hindi"
+ },
+ "filters": {
+  "lmi": "🏷️ May kodigong LMI",
+  "hours": "🕒 May oras"
+ }
+}
