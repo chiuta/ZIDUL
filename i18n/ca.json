@@ -1,0 +1,51 @@
+{
+ "tagline": "monuments històrics a prop",
+ "singular": "Monument",
+ "fields": {
+  "ref:RO:lmi": "Codi patrimonial LMI",
+  "start_date": "Època",
+  "architect": "Arquitecte",
+  "opening_hours": "Horari",
+  "website": "Lloc web"
+ },
+ "reports": {
+  "ok": "✅ Té bon aspecte",
+  "damaged": "🧱 Deteriorat",
+  "danger": "⚠️ Risc d'ensorrament"
+ },
+ "landing": {
+  "headline": "Quin monument tinc a prop?",
+  "lead": "Monuments històrics de Romania tal com estan cartografiats a OpenStreetMap, amb el codi LMI si consta. La llista és incompleta.",
+  "cards": [
+   [
+    "🏷️",
+    "Codi LMI",
+    "Us ajuda a buscar el monument a la Llista oficial de Monuments Històrics."
+   ],
+   [
+    "🧱",
+    "Com està avui",
+    "Anoteu si sembla malmès o perillós."
+   ]
+  ],
+  "faq": [
+   [
+    "És la llista oficial?",
+    "No. La font oficial és la Llista de Monuments Històrics publicada pel Ministeri de Cultura."
+   ],
+   [
+    "Puc entrar-hi?",
+    "No necessàriament. Alguns són privats o tancats; mireu-los des de l'espai públic."
+   ]
+  ]
+ },
+ "notice": "Perill imminent: truqueu al 112. Comuniqueu els danys a la direcció de cultura del districte; els avisos de l'aplicació no arriben a les autoritats.",
+ "values": {
+  "yes": "sí",
+  "no": "no"
+ },
+ "filters": {
+  "lmi": "🏷️ Amb codi LMI",
+  "hours": "🕒 Amb horari"
+ }
+}
