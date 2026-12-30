@@ -1,0 +1,51 @@
+{
+ "tagline": "historische monumenten in de buurt",
+ "singular": "Monument",
+ "fields": {
+  "ref:RO:lmi": "LMI-erfgoedcode",
+  "start_date": "Dateert van",
+  "architect": "Architect",
+  "opening_hours": "Openingstijden",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Ziet er goed uit",
+  "damaged": "🧱 Beschadigd",
+  "danger": "⚠️ Gevaar voor vallende delen"
+ },
+ "landing": {
+  "headline": "Welk monument is bij mij in de buurt?",
+  "lead": "Historische monumenten in Roemenië uit OpenStreetMap, met de LMI-code waar vastgelegd. De lijst is onvolledig.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI-code",
+    "Helpt je het monument op te zoeken in de officiële lijst van historische monumenten."
+   ],
+   [
+    "🧱",
+    "Toestand nu",
+    "Noteer als het beschadigd of gevaarlijk lijkt."
+   ]
+  ],
+  "faq": [
+   [
+    "Is dit de officiële lijst?",
+    "Nee. De officiële bron is de lijst van historische monumenten van het Ministerie van Cultuur."
+   ],
+   [
+    "Kan ik naar binnen?",
+    "Niet per se. Sommige zijn privé of dicht; bekijk ze vanaf de openbare weg."
+   ]
+  ]
+ },
+ "notice": "Direct gevaar: bel 112. Meld schade bij de provinciale cultuurdienst; meldingen in de app bereiken de autoriteiten niet.",
+ "values": {
+  "yes": "ja",
+  "no": "nee"
+ },
+ "filters": {
+  "lmi": "🏷️ Met LMI-code",
+  "hours": "🕒 Met openingstijden"
+ }
+}

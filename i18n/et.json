@@ -1,0 +1,51 @@
+{
+ "tagline": "ajaloomälestised sinu lähedal",
+ "singular": "Mälestis",
+ "fields": {
+  "ref:RO:lmi": "LMI muinsuskood",
+  "start_date": "Pärineb aastast",
+  "architect": "Arhitekt",
+  "opening_hours": "Lahtiolekuajad",
+  "website": "Veebileht"
+ },
+ "reports": {
+  "ok": "✅ Näeb hea välja",
+  "damaged": "🧱 Kahjustatud",
+  "danger": "⚠️ Varisemisoht"
+ },
+ "landing": {
+  "headline": "Milline mälestis on lähedal?",
+  "lead": "Rumeenia ajaloomälestised OpenStreetMapi järgi, LMI-koodiga, kui märgitud. Loend on puudulik.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI-kood",
+    "Aitab mälestise leida ametlikust ajaloomälestiste nimekirjast."
+   ],
+   [
+    "🧱",
+    "Seisund täna",
+    "Märgi, kui see näib kahjustatud või ohtlik."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas see on ametlik nimekiri?",
+    "Ei. Ametlik allikas on kultuuriministeeriumi avaldatud ajaloomälestiste nimekiri."
+   ],
+   [
+    "Kas võin sisse minna?",
+    "Mitte tingimata. Mõned on eravalduses või suletud; vaata neid avalikult alalt."
+   ]
+  ]
+ },
+ "notice": "Vahetu oht: helista 112. Kahjustustest teata maakonna kultuuriametile; rakenduse teated ametivõimudeni ei jõua.",
+ "values": {
+  "yes": "jah",
+  "no": "ei"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI-koodiga",
+  "hours": "🕒 Lahtiolekuaegadega"
+ }
+}

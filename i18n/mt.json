@@ -1,0 +1,51 @@
+{
+ "tagline": "monumenti storiċi qribek",
+ "singular": "Monument",
+ "fields": {
+  "ref:RO:lmi": "Kodiċi tal-wirt LMI",
+  "start_date": "Data tax-xogħol",
+  "architect": "Perit",
+  "opening_hours": "Ħinijiet",
+  "website": "Sit web"
+ },
+ "reports": {
+  "ok": "✅ Jidher tajjeb",
+  "damaged": "🧱 Bil-ħsara",
+  "danger": "⚠️ Periklu ta’ waqgħa"
+ },
+ "landing": {
+  "headline": "Liema monument qribi?",
+  "lead": "Monumenti storiċi fir-Rumanija kif immappjati f’OpenStreetMap, bil-kodiċi LMI fejn irreġistrat. Il-lista mhix kompluta.",
+  "cards": [
+   [
+    "🏷️",
+    "Kodiċi LMI",
+    "Jgħinek tfittex il-monument fil-Lista uffiċjali tal-Monumenti Storiċi."
+   ],
+   [
+    "🧱",
+    "L-istat illum",
+    "Innota jekk jidher bil-ħsara jew perikoluż."
+   ]
+  ],
+  "faq": [
+   [
+    "Din il-lista uffiċjali?",
+    "Le. Is-sors uffiċjali hu l-Lista tal-Monumenti Storiċi ppubblikata mill-Ministeru tal-Kultura."
+   ],
+   [
+    "Nista’ nidħol?",
+    "Mhux bilfors. Xi wħud privati jew magħluqa; arahom minn spazju pubbliku."
+   ]
+  ]
+ },
+ "notice": "Periklu immedjat: ċempel 112. Irrapporta ħsara lid-Direttorat tal-Kultura tal-kontea; ir-rapporti fl-app ma jaslux għand l-awtoritajiet.",
+ "values": {
+  "yes": "iva",
+  "no": "le"
+ },
+ "filters": {
+  "lmi": "🏷️ B’kodiċi LMI",
+  "hours": "🕒 Bil-ħinijiet"
+ }
+}

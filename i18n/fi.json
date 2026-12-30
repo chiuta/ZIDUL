@@ -1,0 +1,51 @@
+{
+ "tagline": "historialliset muistomerkit lähelläsi",
+ "singular": "Muistomerkki",
+ "fields": {
+  "ref:RO:lmi": "LMI-kulttuuriperintökoodi",
+  "start_date": "Ajoitus",
+  "architect": "Arkkitehti",
+  "opening_hours": "Aukioloajat",
+  "website": "Verkkosivu"
+ },
+ "reports": {
+  "ok": "✅ Näyttää hyvältä",
+  "damaged": "🧱 Vaurioitunut",
+  "danger": "⚠️ Sortumisvaara"
+ },
+ "landing": {
+  "headline": "Mikä muistomerkki on lähellä?",
+  "lead": "Romanian historialliset muistomerkit OpenStreetMapin mukaan, LMI-koodi jos merkitty. Luettelo on puutteellinen.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI-koodi",
+    "Auttaa etsimään kohteen virallisesta historiallisten muistomerkkien luettelosta."
+   ],
+   [
+    "🧱",
+    "Kunto tänään",
+    "Merkitse, jos se näyttää vaurioituneelta tai vaaralliselta."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko tämä virallinen luettelo?",
+    "Ei. Virallinen lähde on kulttuuriministeriön julkaisema historiallisten muistomerkkien luettelo."
+   ],
+   [
+    "Saako sisään?",
+    "Ei välttämättä. Osa on yksityisiä tai suljettuja; katso julkiselta alueelta."
+   ]
+  ]
+ },
+ "notice": "Välitön vaara: soita 112. Ilmoita vaurioista maakunnan kulttuurivirastolle; sovelluksen ilmoitukset eivät mene viranomaisille.",
+ "values": {
+  "yes": "kyllä",
+  "no": "ei"
+ },
+ "filters": {
+  "lmi": "🏷️ LMI-koodilla",
+  "hours": "🕒 Aukioloajat tiedossa"
+ }
+}

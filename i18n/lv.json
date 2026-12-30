@@ -1,0 +1,51 @@
+{
+ "tagline": "vēstures pieminekļi tavā tuvumā",
+ "singular": "Piemineklis",
+ "fields": {
+  "ref:RO:lmi": "LMI mantojuma kods",
+  "start_date": "Datējums",
+  "architect": "Arhitekts",
+  "opening_hours": "Darba laiks",
+  "website": "Tīmekļa vietne"
+ },
+ "reports": {
+  "ok": "✅ Izskatās labi",
+  "damaged": "🧱 Bojāts",
+  "danger": "⚠️ Krītošu daļu risks"
+ },
+ "landing": {
+  "headline": "Kurš piemineklis ir tuvumā?",
+  "lead": "Vēstures pieminekļi Rumānijā pēc OpenStreetMap ar LMI kodu, ja ierakstīts. Saraksts nav pilnīgs.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kods",
+    "Palīdz atrast pieminekli oficiālajā vēstures pieminekļu sarakstā."
+   ],
+   [
+    "🧱",
+    "Stāvoklis šodien",
+    "Atzīmē, ja izskatās bojāts vai bīstams."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai šis ir oficiālais saraksts?",
+    "Nē. Oficiālais avots ir Kultūras ministrijas publicētais vēstures pieminekļu saraksts."
+   ],
+   [
+    "Vai var ieiet?",
+    "Ne obligāti. Daži ir privāti vai slēgti; aplūko no publiskas vietas."
+   ]
+  ]
+ },
+ "notice": "Tūlītējas briesmas: zvani 112. Par bojājumiem ziņo apriņķa kultūras direkcijai; lietotnes ziņojumi iestādēs nenonāk.",
+ "values": {
+  "yes": "jā",
+  "no": "nē"
+ },
+ "filters": {
+  "lmi": "🏷️ Ar LMI kodu",
+  "hours": "🕒 Ar darba laiku"
+ }
+}

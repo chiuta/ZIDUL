@@ -1,0 +1,51 @@
+{
+ "tagline": "historiska monument nära dig",
+ "singular": "Monument",
+ "fields": {
+  "ref:RO:lmi": "LMI-kod för kulturarv",
+  "start_date": "Daterad",
+  "architect": "Arkitekt",
+  "opening_hours": "Öppettider",
+  "website": "Webbplats"
+ },
+ "reports": {
+  "ok": "✅ Ser bra ut",
+  "damaged": "🧱 Skadat",
+  "danger": "⚠️ Rasrisk"
+ },
+ "landing": {
+  "headline": "Vilket monument finns nära mig?",
+  "lead": "Historiska monument i Rumänien från OpenStreetMap, med LMI-kod där den anges. Listan är ofullständig.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI-kod",
+    "Hjälper dig att slå upp monumentet i den officiella listan över historiska monument."
+   ],
+   [
+    "🧱",
+    "Skick i dag",
+    "Notera om det ser skadat eller farligt ut."
+   ]
+  ],
+  "faq": [
+   [
+    "Är detta den officiella listan?",
+    "Nej. Den officiella källan är listan över historiska monument som ges ut av kulturministeriet."
+   ],
+   [
+    "Får jag gå in?",
+    "Inte nödvändigtvis. Vissa är privata eller stängda; titta från allmän plats."
+   ]
+  ]
+ },
+ "notice": "Omedelbar fara: ring 112. Anmäl skador till länets kulturdirektorat; rapporter i appen når inte myndigheterna.",
+ "values": {
+  "yes": "ja",
+  "no": "nej"
+ },
+ "filters": {
+  "lmi": "🏷️ Med LMI-kod",
+  "hours": "🕒 Med öppettider"
+ }
+}

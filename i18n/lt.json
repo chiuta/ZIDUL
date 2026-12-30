@@ -1,0 +1,51 @@
+{
+ "tagline": "istorijos paminklai netoliese",
+ "singular": "Paminklas",
+ "fields": {
+  "ref:RO:lmi": "LMI paveldo kodas",
+  "start_date": "Datuojama",
+  "architect": "Architektas",
+  "opening_hours": "Darbo laikas",
+  "website": "Svetainė"
+ },
+ "reports": {
+  "ok": "✅ Atrodo gerai",
+  "damaged": "🧱 Apgadintas",
+  "danger": "⚠️ Griūties pavojus"
+ },
+ "landing": {
+  "headline": "Koks paminklas netoliese?",
+  "lead": "Istorijos paminklai Rumunijoje pagal OpenStreetMap su LMI kodu, kur įrašytas. Sąrašas nepilnas.",
+  "cards": [
+   [
+    "🏷️",
+    "LMI kodas",
+    "Padeda rasti paminklą oficialiame istorijos paminklų sąraše."
+   ],
+   [
+    "🧱",
+    "Būklė šiandien",
+    "Pažymėkite, jei atrodo apgadintas ar pavojingas."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar tai oficialus sąrašas?",
+    "Ne. Oficialus šaltinis – Kultūros ministerijos skelbiamas istorijos paminklų sąrašas."
+   ],
+   [
+    "Ar galima įeiti?",
+    "Nebūtinai. Kai kurie privatūs ar uždaryti; žiūrėkite iš viešos vietos."
+   ]
+  ]
+ },
+ "notice": "Tiesioginis pavojus: skambinkite 112. Apie žalą praneškite apskrities kultūros direkcijai; programėlės pranešimai įstaigų nepasiekia.",
+ "values": {
+  "yes": "taip",
+  "no": "ne"
+ },
+ "filters": {
+  "lmi": "🏷️ Su LMI kodu",
+  "hours": "🕒 Su darbo laiku"
+ }
+}

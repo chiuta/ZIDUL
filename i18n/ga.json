@@ -1,0 +1,51 @@
+{
+ "tagline": "séadchomharthaí stairiúla in aice leat",
+ "singular": "Séadchomhartha",
+ "fields": {
+  "ref:RO:lmi": "Cód oidhreachta LMI",
+  "start_date": "Dáta an tsaothair",
+  "architect": "Ailtire",
+  "opening_hours": "Uaireanta",
+  "website": "Suíomh gréasáin"
+ },
+ "reports": {
+  "ok": "✅ Cuma cheart air",
+  "damaged": "🧱 Damáiste",
+  "danger": "⚠️ Baol titime"
+ },
+ "landing": {
+  "headline": "Cén séadchomhartha atá in aice liom?",
+  "lead": "Séadchomharthaí stairiúla sa Rómáin mar atá mapáilte in OpenStreetMap, leis an gcód LMI áit a bhfuil sé taifeadta. Tá an liosta neamhiomlán.",
+  "cards": [
+   [
+    "🏷️",
+    "Cód LMI",
+    "Cabhraíonn sé leat an séadchomhartha a chuardach i Liosta oifigiúil na Séadchomharthaí Stairiúla."
+   ],
+   [
+    "🧱",
+    "Staid inniu",
+    "Tabhair faoi deara má tá cuma dhamáiste nó chontúirteach air."
+   ]
+  ],
+  "faq": [
+   [
+    "An é seo an liosta oifigiúil?",
+    "Ní hé. Is é an fhoinse oifigiúil Liosta na Séadchomharthaí Stairiúla a fhoilsíonn an Aireacht Cultúir."
+   ],
+   [
+    "An féidir dul isteach?",
+    "Ní gá. Tá cuid acu príobháideach nó dúnta; féach orthu ó spás poiblí."
+   ]
+  ]
+ },
+ "notice": "Contúirt láithreach: glaoigh ar 112. Tuairiscigh damáiste do Stiúrthóireacht Chultúir an Chontae; ní shroicheann tuairiscí san aip na húdaráis.",
+ "values": {
+  "yes": "tá",
+  "no": "níl"
+ },
+ "filters": {
+  "lmi": "🏷️ Le cód LMI",
+  "hours": "🕒 Le huaireanta"
+ }
+}

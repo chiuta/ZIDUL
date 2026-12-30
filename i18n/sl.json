@@ -1,0 +1,51 @@
+{
+ "tagline": "zgodovinski spomeniki v bližini",
+ "singular": "Spomenik",
+ "fields": {
+  "ref:RO:lmi": "Koda dediščine LMI",
+  "start_date": "Iz leta",
+  "architect": "Arhitekt",
+  "opening_hours": "Delovni čas",
+  "website": "Spletna stran"
+ },
+ "reports": {
+  "ok": "✅ Videti je v redu",
+  "damaged": "🧱 Poškodovan",
+  "danger": "⚠️ Nevarnost padanja delov"
+ },
+ "landing": {
+  "headline": "Kateri spomenik je blizu?",
+  "lead": "Zgodovinski spomeniki v Romuniji po OpenStreetMap s kodo LMI, kjer je zapisana. Seznam ni popoln.",
+  "cards": [
+   [
+    "🏷️",
+    "Koda LMI",
+    "Pomaga poiskati spomenik na uradnem seznamu zgodovinskih spomenikov."
+   ],
+   [
+    "🧱",
+    "Stanje danes",
+    "Zabeležite, če je videti poškodovan ali nevaren."
+   ]
+  ],
+  "faq": [
+   [
+    "Je to uradni seznam?",
+    "Ne. Uradni vir je seznam zgodovinskih spomenikov, ki ga objavlja ministrstvo za kulturo."
+   ],
+   [
+    "Lahko vstopim?",
+    "Ne nujno. Nekateri so zasebni ali zaprti; oglejte si jih z javne površine."
+   ]
+  ]
+ },
+ "notice": "Neposredna nevarnost: pokličite 112. Škodo prijavite okrožni direkciji za kulturo; sporočila v aplikaciji ne dosežejo organov.",
+ "values": {
+  "yes": "da",
+  "no": "ne"
+ },
+ "filters": {
+  "lmi": "🏷️ S kodo LMI",
+  "hours": "🕒 Z urnikom"
+ }
+}
