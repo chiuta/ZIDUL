@@ -1,0 +1,51 @@
+{
+ "tagline": "di tích lịch sử gần bạn",
+ "singular": "Di tích",
+ "fields": {
+  "ref:RO:lmi": "Mã di sản LMI",
+  "start_date": "Niên đại",
+  "architect": "Kiến trúc sư",
+  "opening_hours": "Giờ mở cửa",
+  "website": "Trang web"
+ },
+ "reports": {
+  "ok": "✅ Trông ổn",
+  "damaged": "🧱 Hư hại",
+  "danger": "⚠️ Nguy cơ đổ sập"
+ },
+ "landing": {
+  "headline": "Di tích nào ở gần tôi?",
+  "lead": "Di tích lịch sử ở Romania theo bản đồ OpenStreetMap, kèm mã LMI nếu có ghi. Danh sách chưa đầy đủ.",
+  "cards": [
+   [
+    "🏷️",
+    "Mã LMI",
+    "Giúp bạn tra di tích trong Danh mục Di tích Lịch sử chính thức."
+   ],
+   [
+    "🧱",
+    "Tình trạng hiện nay",
+    "Ghi nhận nếu trông bị hư hại hoặc nguy hiểm."
+   ]
+  ],
+  "faq": [
+   [
+    "Đây có phải danh mục chính thức?",
+    "Không. Nguồn chính thức là Danh mục Di tích Lịch sử do Bộ Văn hóa công bố."
+   ],
+   [
+    "Tôi vào trong được không?",
+    "Chưa chắc. Một số là nhà riêng hoặc đóng cửa; hãy ngắm từ nơi công cộng."
+   ]
+  ]
+ },
+ "notice": "Nguy hiểm tức thời: gọi 112. Báo hư hại cho Sở Văn hóa của hạt; báo cáo trong ứng dụng không đến chính quyền.",
+ "values": {
+  "yes": "có",
+  "no": "không"
+ },
+ "filters": {
+  "lmi": "🏷️ Có mã LMI",
+  "hours": "🕒 Có giờ mở cửa"
+ }
+}
